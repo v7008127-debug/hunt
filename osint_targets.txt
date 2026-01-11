@@ -1,0 +1,5 @@
+test@example.com
+admin@company.com
+info@startup.io
+support@webapp.net
+contact@business.org

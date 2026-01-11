@@ -1,0 +1,10 @@
+backup
+production
+database
+sql-dumps
+configs
+wordpress-backup
+env-files
+private-data
+storage-db
+credentials

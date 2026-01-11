@@ -1,0 +1,10 @@
+test-bucket
+dev-data
+prod-backup
+company-files
+site-assets
+app-logs
+database-dumps
+secure-storage
+internal-docs
+public-media
